@@ -1,0 +1,139 @@
+/* General Body Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f7fa;  /* Soft pastel background */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header Styling */
+header {
+    width: 100%;
+    background: linear-gradient(135deg, #a8c9ff, #c8d8f0);  /* Pastel blue shades */
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1.8em;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    letter-spacing: 2px;
+}
+
+/* Note Cards Styling */
+.note {
+    background: linear-gradient(135deg, #a8c9ff, #c8d8f0);  /* Pastel blue shades */
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px 30px;
+    font-family: 'Poppins', sans-serif;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+    text-align: center;
+    width: 200px;
+    min-height: 120px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    white-space: nowrap;
+    overflow-x: auto;
+    margin-right: 15px;
+}
+
+/* Hover Effect for Notes */
+.note:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Delete Button Styling (specific to Note.js) */
+.note .delete {
+    background-color: #f2ecef;  /* Soft pastel pink */
+    color: rgb(11, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s;
+    text-transform: uppercase;
+}
+
+/* Delete Button Hover Effect */
+.note .delete:hover {
+    background-color: #f1b0c7;  /* Slightly darker pastel pink on hover */
+    transform: scale(1.1);
+}
+
+/* Form Styling */
+.form1, .form {
+    background: linear-gradient(135deg, #a8c9ff, #c8d8f0);  /* Pastel blue shades */
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 600px;
+    width: 100%;
+    margin: 40px auto;  /* Increased margin for more space */
+    box-sizing: border-box;
+    color: #333;
+}
+
+/* Form Header */
+.form1 h2, .form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    color: #4c6e8f;  /* Subtle, darker blue */
+    font-weight: bold;
+}
+
+/* Form Inputs and Buttons */
+.form1 input, .form1 textarea, .form1 button,
+.form input, .form textarea, .form button {
+    margin: 12px 0;
+    padding: 12px;
+    font-size: 1em;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+/* Focused Inputs and Textareas */
+.form1 input:focus, .form1 textarea:focus,
+.form input:focus, .form textarea:focus {
+    border: 2px solid #4c6e8f;  /* Darker blue border on focus */
+    outline: none;
+    box-shadow: 0 0 8px rgba(76, 110, 143, 0.5);
+    background-color: #f6f6f1;
+}
+
+/* Form Submit Buttons */
+.form1 button, .form button {
+    background-color: #4c6e8f;  /* Darker pastel blue */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.form1 button:hover, .form button:hover {
+    background-color: #3a4f6f;  /* Darker blue on hover */
+    transform: scale(1.05);
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    background-color: #f5f7fa;  /* Matching soft pastel background */
+    padding: 12px 0;
+    color: #666;
+    font-size: 1em;
+    border-top: 2px solid #ddd;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
